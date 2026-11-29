@@ -19,7 +19,7 @@ __plugin_meta__ = PluginMetadata(
 /typdoc ⟨关键词⟩…
 /typst-doc ⟨关键词⟩…
 
-1. 先搜索 typst-doc-cn.github.io/guide 的各级标题和 URL。
+1. 先搜索 typst.dev/guide 的各级标题和 URL。
 2. 若无结果，再搜索 typst.app/docs 的标题和类型名。
 3. 若无结果，继续搜索 sitandr.github.io/typst-examples-book/book 的各级标题。
 目前不会搜索网页内容和标签。
@@ -47,7 +47,7 @@ add_handler(
     tyd,
     build_handler(
         base_url=[
-            "https://typst-doc-cn.github.io/guide",
+            "https://typst.dev/guide",
             "https://typst.app",
             "https://sitandr.github.io/typst-examples-book/book",
         ],
